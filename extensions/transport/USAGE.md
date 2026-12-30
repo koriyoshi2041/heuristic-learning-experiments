@@ -1,0 +1,5 @@
+# Cooperative box transport
+
+Run `python3 -B check.py` here with Python 3.10 or later. The check uses only the standard library. In the VMAS 1.5.2 Transport simulation, four agents push a box toward a circular goal. The NumPy controller [policy.py](policy.py) jointly uses all four observation vectors. Instantiate `Team("hold")` and call `act(obs, t)` on a batch from time zero. Every 50 steps it assigns the four agents to contact positions by comparing 24 permutations. It keeps agents clear of the corners until aligned.
+
+The mass-50 panel uses three vectorized batches of 128 starts. The mass-70 panel uses one new batch. Pair by mass, batch seed and episode. At 1,300 steps the built-in VMAS policy delivered 313 of 384 boxes and the team rule delivered 371. With a 1,900-step limit, the counts were 373 and 384. Mean capped completion time fell from 862 to 639 steps. The mean final cumulative reward fell from 84.50 to 83.81 because it measures center distance progress and a corner can reach the goal first. Reward and delivery time answer different questions.
