@@ -1,0 +1,5 @@
+observed,plus_Z,minus_Z,plus_actions,minus_actions
+,0.5,0.5,AAA,AAA
+X=A,0.5,0.5,AAA,AAA
+Y=A,0.5,0.5,AAA,AAA
+X=A Y=A,0.6715,0.3285,AAB,AAA

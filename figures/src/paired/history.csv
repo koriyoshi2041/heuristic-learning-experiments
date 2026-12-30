@@ -1,0 +1,17 @@
+index,tested,before,after_I,after_II,I1,I2,II1,II2
+0,1,A,A,A,A,B,A,B
+1,0,A,A,A,A,B,A,B
+2,0,A,B,B,B,A,B,A
+3,0,A,B,B,B,A,B,A
+4,0,A,B,A,B,A,A,B
+5,0,A,B,A,B,A,A,B
+6,0,A,A,B,A,B,B,A
+7,0,A,A,B,A,B,B,A
+8,0,A,B,B,A,B,A,B
+9,0,A,B,B,B,A,B,A
+10,0,A,A,A,A,B,A,B
+11,0,A,A,A,A,B,A,B
+12,0,A,A,B,A,B,B,A
+13,0,A,A,B,A,B,B,A
+14,0,A,B,A,B,A,A,B
+15,0,A,B,A,B,A,A,B
