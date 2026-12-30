@@ -1,0 +1,34 @@
+{
+  "files": {
+    "policy.py": "f9fd647ad5e8c5cc2958f7f1ce3bbcdeb6c819f851f0fd32ae90336197db9f3b",
+    "run.py": "7c52a19a60bad54af75a2900667dfe2865e60e3d37f75984f9140dcb227dc4c0"
+  },
+  "versions": [
+    "solo",
+    "fifo",
+    "earliest",
+    "reorder",
+    "pool",
+    "fair",
+    "flow"
+  ],
+  "final": "flow",
+  "seeds": {
+    "dev": [
+      101,
+      124
+    ],
+    "test": [
+      3101,
+      3180
+    ],
+    "peak": [
+      7101,
+      7180
+    ],
+    "small": [
+      9301,
+      9320
+    ]
+  }
+}
