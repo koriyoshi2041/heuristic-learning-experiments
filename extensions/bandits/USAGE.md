@@ -1,0 +1,5 @@
+# Retesting a neglected option
+
+In each 20,000-step run a policy selects one option and observes a binary reward. Regret sums the difference between the best and chosen expected rewards at each step. The table includes actual rewards and resets. Each problem uses the same 128 reward seeds across four policies. `policies.hpp` supplies the C++17 decision rules. Construct `Policy(seed, arms, method)`, call `choose()`, then pass the selected index and binary reward to `update`.
+
+Run `python3 -B check.py` for a standard-library score audit. On the six [SMPyBandits schedules](https://github.com/SMPyBandits/SMPyBandits/blob/master/SMPyBandits/configuration_nonstationary.py) P0–P5, mean regret was 336.7 with a 500-step window, 239.6 with global resets, 192.9 with a fixed retest delay and 180.8 with adaptive retesting. The adaptive rule (A2) beat global resets on 317 of 768 paired runs. Its largest gain came from P0. P6 and P7 are separate simulations where one option or every option changes at random. Global resets win on P7. The table and the policy source support score checks and new comparisons with an external reward simulator.
