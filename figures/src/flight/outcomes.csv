@@ -1,0 +1,5 @@
+flight,first_s,first_gates,score,cues,all,physics,repair,next_gates,rollout_s,finish_s
+1,2.0,0,T,G,G,G,G,5,11.56,11.54
+1,2.0,0,T,G,G,G,T,0,2.74,
+2,2.0,0,T,T,T,T,G,0,1.98,
+2,2.0,0,T,T,T,T,T,5,15.38,15.36
