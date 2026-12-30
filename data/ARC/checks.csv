@@ -1,0 +1,5 @@
+condition,cases,v39,v40,v40_initial_only
+original,3,match,match,match
+consistent transformation,9,match,match,match
+reordered snapshots,6,match,reject,match
+one reversed arrow,6,match,reject,match
