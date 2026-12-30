@@ -1,0 +1,7 @@
+# Learning the order of grid transformations
+
+Each synthetic puzzle combines one of eight spatial transformations and one of ten binary operations. After a common first guess that copies the left panel, programs use two demonstrations to rank candidate rules. Both test grids must match exactly. The historical and target sets use disjoint combinations of transformation and operation. These generated panels form a separate experiment from the public ARC tasks.
+
+Run `python3 -B check.py` to compare all eight policies. A logistic ranker fitted to 1,280 historical puzzles uses coarse spatial statistics to predict which directions are promising. In two attempts it solved 119/120 targets, against 86 with a center-of-mass rule and 91 when old successes were reassigned to other puzzles. Hand-coded 4 × 4 regional density comparisons solved 120. Every policy finished within 32 attempts. Targets occur in 40 families of three, which are the units for paired uncertainty estimates.
+
+The outcomes table contains each submission state and its cost, counting the first guess. The catalog lists candidate programs. The history table gives the earlier winners and the donor for the shuffled control. The suffix pre restricts the fitted part of ranking to the first demonstration. Optional `python3 search.py` requires NumPy to regenerate the targets and verify submissions. `python3 fit.py` additionally needs scikit-learn to refit weights from the historical generator.
