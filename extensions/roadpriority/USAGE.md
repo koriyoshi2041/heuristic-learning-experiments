@@ -1,0 +1,9 @@
+# Is a parked vehicle blocking every route?
+
+The first experiment studies multi-agent path finding (MAPF) on 200 scenarios, 20 per map. Temporarily mark every goal as occupied, then prioritize the vehicles that would lose their routes. Clear the temporary obstacles before actual planning. All methods get four attempts and 240,000 expansions in total. The original panel combines six familiar maps and four new maps. It is distinct from the 96-scenario replication.
+
+Run `python3 -B check.py` to compare first attempts and final solutions. In blind.csv, longest route first with a failed vehicle moved to the front on retries (repair) solved 154 then 173 of 200. The reachability rule (risk) solved 184 then 198. A separate replay on these same instances (retroblind.csv) prioritized the same number of vehicles by distance alone (volume), solving 136 then 194. Interpret that as a diagnostic on the original scenarios.
+
+The controlled parking experiment adds one vehicle already at its goal to each delivery route. Two placements on each route give 2,160 cases over six maps. All four policies solved every case. Checking whether deleting the parking cell breaks connectivity (gate) reduced expansions from 1,078,922 with a stay-first retry rule to 363,985. It required 197 departures, compared to 1,080 when protecting a single shortest route.
+
+The kernels use C++17 and require external [Moving AI instances](https://www.movingai.com/benchmarks/mapf/index.html). Compile sipp/pp.cpp for the original panel and parking.cpp for the two-vehicle test. Arguments are `4 240000 paths.txt` and `paths.txt` respectively. Standard input uses a map name, width, height, scenario count, map rows, then each scenario's kind, ID, vehicle count and row-major start/goal index pairs. In the parking task, rows are indexed from one and onroute distinguishes the two placements. Recomputing scores requires only the CSVs.
