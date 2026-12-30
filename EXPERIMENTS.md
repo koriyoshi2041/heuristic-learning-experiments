@@ -25,6 +25,7 @@ Each link below opens a study with its input, comparison and scoring unit. From 
 - [Choosing among closely related grips · 转笔动作库](extensions/pen_library/USAGE.md)
 - [Recognizing a contact change while spinning · 旋转中识别摩擦变化](extensions/pen_switch/USAGE.md)
 - [What survives when the joint offsets are removed? · 区分转笔动作中各关节的作用](extensions/pen_offsets/USAGE.md)
+- [Choosing when to smooth a pen-spinning motion · 从手指运动判断何时平滑转笔动作](extensions/pen_load/USAGE.md)
 - [Picking a diagnostic hammer trial · 选择能区分两种读数的锤击](extensions/hammer_cues/USAGE.md)
 - [Reusing an aiming boundary on nine tables · 复用九张球桌上的角度分组](extensions/slide_grouping/USAGE.md)
 - [Four shots on a new surface · 试球与接触模型](extensions/slide_surface/USAGE.md)
