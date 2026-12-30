@@ -1,0 +1,4 @@
+numpy==2.4.6
+gymnasium==1.4.0
+gymnasium-robotics==1.4.3
+mujoco==4.2.0
