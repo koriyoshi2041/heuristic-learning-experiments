@@ -1,0 +1,7 @@
+method,scope,n,stable_return,hidden_return,gained,lost
+Cycle,all,512,206,504,304,6
+Cycle,scheduled,501,200,494,300,6
+Cycle,isolated,491,190,490,300,0
+CycleBlind,all,512,248,249,4,3
+CycleBlind,scheduled,498,239,236,0,3
+CycleBlind,isolated,479,230,230,0,0
