@@ -1,0 +1,5 @@
+# Recovering translation accuracy
+
+The two compact MNIST classifiers are identified by their original sizes, [154 bytes](https://x.com/MilesCranmer/status/2137236204248764563) and [147 bytes](https://x.com/SolsticeEm73365/status/2137307196853739661). The extra centering operation is outside these byte counts. Every test image was shifted by two pixels in each cardinal direction with zero padding. The repair moves the grayscale center of mass to the nearest integer offset toward pixel (14, 14), using only the received image.
+
+Run `python3 -B check.py` to score the paired correctness bits. Index identifies one test image. A suffix of 0 denotes direct classification and 1 denotes centering first. For the 147-byte model, the number correct in all four directions rose from 5,009 to 9,518 of 10,000. These are four views of each digit. The table stores only outcomes. For a separate implementation, `center.center` accepts a NumPy batch of nonempty 28 × 28 images with floating-point intensities. Obtain the classifiers and MNIST images separately.
