@@ -1,0 +1,9 @@
+part,group,cars,trapped_by4,jobs
+new,zero,0,0,0
+new,brief,0,0,0
+new,other_visit,0,0,0
+new,quiet,0,0,0
+seen,zero,1,1,1
+seen,brief,18,2,15
+seen,other_visit,279,0,25
+seen,quiet,4012,0,27
