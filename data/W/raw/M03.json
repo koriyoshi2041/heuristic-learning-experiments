@@ -1,0 +1,36 @@
+{
+  "angles": [
+    0.13,
+    0.24,
+    0.3,
+    0.34,
+    0.36,
+    0.38,
+    0.4,
+    0.416,
+    0.432
+  ],
+  "ranges": [
+    0.68,
+    0.695,
+    0.71,
+    0.725,
+    0.74,
+    0.76,
+    0.78
+  ],
+  "S_mm": 6.520395339825067,
+  "T_mm": -17.49436449469542,
+  "rows": [
+    "TTTTTTTT",
+    "TTTTTTTT",
+    "SSTTTTTT",
+    "SSSSTTTT",
+    "SSSSSSST",
+    "SSSSSSSS",
+    "SSSSSSSS",
+    "SSSSSSSS",
+    "SSSSSSSS",
+    "SSSSSSSS"
+  ]
+}
