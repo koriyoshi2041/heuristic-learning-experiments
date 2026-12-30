@@ -1,0 +1,9 @@
+# Task-specific ARC solutions
+
+Run `python3 -B check.py` to audit the task IDs and per-level action counts. The programs were tailored to individual public puzzles or games. These are local development results. The unit of analysis is the task or game, with repeated seeds kept together.
+
+* `arc1.csv` and `arc2.csv` identify the public puzzles by ID. Each row gives the zero-based index, ID, selected rule, exact task match, matching output grids, and total output grids. The two sets contain 400 and 120 tasks with six shared IDs. The tables support coverage checks. To inspect the rule for puzzle 5545f144, pass a NumPy array of its input grid to `arrow.arrow_steps` with SciPy installed. The return value gives the sampling interval and reconstructed path.
+* `arc3.csv` reports the final offline run of each per-game policy. All 183 levels across 25 games were cleared in 6,449 actions at seed 0. The SDK reference totals 17,135. Seeds 17 and 1009 repeat the same levels. Counts include in-run probes. Policy design time is separate.
+* Each module under `policies/` uses the first four letters of a game ID as its filename. Call `route(frame)` with a 64 × 64 NumPy array of palette indices. The result is a sequence of actions or a generator that receives the latest frame after every action. Pairs denote click coordinates. For an optional replay, obtain the matching [ARC-AGI-3 environments](https://arcprize.org/arc-agi/3) separately through the public SDK. With the game files installed locally, run `python3 policies/replay.py lf52` here. The measurements used Python 3.12, arc-agi 0.9.10, arcengine 0.9.3 and NumPy 2.6.0.
+
+The grid tasks are available through [ARC-AGI](https://github.com/fchollet/ARC-AGI) and [ARC-AGI-2](https://github.com/arcprize/ARC-AGI-2). The tables report exact matches from the saved evaluations. The offline checker audits the records without loading the original puzzles.
